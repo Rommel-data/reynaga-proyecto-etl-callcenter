@@ -1,0 +1,131 @@
+﻿agent_id,agent_name,site_full,skills,level,work_shift,quality_score,tenure_months,hire_date
+AG001,Valeria Gutiérrez,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","WhatsApp, Correo",J,N,82.3,11,2026-01-05
+AG002,Milagros Salazar,"Av. Elmer Faucett 3443, Callao, CAL-07001",Chat,S,T,0.0,24,2024-12-11
+AG003,Manuel Cárdenas,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Chat",S,M,80.7,12,2025-12-06
+AG004,Carlos Soto,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","CHAT, CORREO",J,N,69.8,4,2026-08-03
+AG005,Carlos Rojas,"Av. Elmer Faucett 3443, Callao, CAL-07001","WHATSAPP, CHAT",J,T,69.2,7,2026-05-05
+AG006,Alonso Cárdenas,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, WhatsApp",S,T,77.0,14,2025-10-07
+AG007,Iván Flores,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","Voz, Correo, WhatsApp",SR,M,88.7,83,2020-02-06
+AG008,Alonso Soto,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","Voz, Correo",J,N,0.0,7,2026-05-05
+AG009,Ximena Espinoza,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, Correo",S,M,72.1,21,2025-03-11
+AG010,Jorge Quispe,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Chat, Correo",J,M,81.3,5,2026-07-04
+AG011,Luis Vega,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",VOZ,SR,T,89.5,85,2019-12-08
+AG012,Sergio Cárdenas,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","Voz, WhatsApp",SR,T,88.1,64,2021-08-29
+AG013,Camila Vega,"Av. Javier Prado Este 1450 ,  Torre B, San Isidro, LIM-15036","VOZ, WHATSAPP",S,T,62.3,15,2025-09-07
+AG014,Sofía Vargas,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, WhatsApp, Correo",S,T,77.9,25,2024-11-11
+AG015,Sofía Torres,"Av. Elmer Faucett 3443, Callao, CAL-07001",WhatsApp,S,M,71.2,32,2024-04-15
+AG016,Alonso Paredes,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","VOZ, CORREO",SR,T,90.0,85,2019-12-08
+AG017,Carlos Torres,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",CHAT,J,M,74.7,7,2026-05-05
+AG018,Iván Medina,"Av. Elmer Faucett 3443, Callao, CAL-07001",Voz,J,T,76.0,3,2026-09-02
+AG019,Sergio Vargas,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, WhatsApp, Correo",J,N,66.8,4,2026-08-03
+AG020,Gabriela Soto,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",WhatsApp,J,M,67.5,11,2026-01-05
+AG021,Camila Silva,"Av. Elmer Faucett 3443, Callao, CAL-07001","VOZ, CORREO",S,M,81.1,22,2025-02-09
+AG022,Paola Castillo,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Correo, Chat",J,T,53.3,5,2026-07-04
+AG023,Mariana Gutiérrez,"Av. Elmer Faucett 3443, Callao, CAL-07001",Voz,S,N,75.0,26,2024-10-12
+AG024,Andrea Ríos,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, Correo",J,N,64.2,5,2026-07-04
+AG025,Luis Vargas,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",WhatsApp,J,N,71.6,11,2026-01-05
+AG026,Miguel Paredes,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Chat, Correo",j,N,64.8,4,2026-08-03
+AG027,Mariana Chávez,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",Correo,J,N,73.2,4,2026-08-03
+AG028,Valeria Ríos,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Chat",S,M,,35,2024-01-16
+AG029,Piero Rojas,"Av. Elmer Faucett 3443, Callao, CAL-07001",VOZ,J,N,74.0,11,2026-01-05
+AG030,Bruno Castillo,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Chat, Correo",j,N,83.5,1,2026-11-01
+AG031,Piero Flores,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Correo",J,M,78.9,9,2026-03-06
+AG032,Camila Rojas,"Av. Elmer Faucett 3443, Callao, CAL-07001",WHATSAPP,SR,M,92.6,63,2021-09-28
+AG033,Sofía Ríos,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Correo",S ,T,86.0,30,2024-06-14
+AG034,Camila Quispe,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, WhatsApp",S,N,75.4,27,2024-09-12
+AG035,Mariana Castillo,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001",WhatsApp,J,M,62.6,2,2026-10-02
+AG036,Lucía Ríos,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Correo",SR,T,80.1,40,2023-08-19
+AG037,Piero Mendoza,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Chat",S,M,79.4,34,2024-02-15
+AG038,Carlos Huamán,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","Chat, Correo, WhatsApp",J,N,78.3,2,2026-10-02
+AG039,José Silva,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","VOZ, WHATSAPP, CORREO",Sr,M,80.9,95,2019-02-11
+AG040,Karen Torres,"Av. Elmer Faucett 3443, Callao, CAL-07001",Chat,J,N,71.3,2,2026-10-02
+AG041,José Castillo,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Correo, Chat",S,M,69.3,24,2024-12-11
+AG042,Ximena Vargas,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","WHATSAPP, CHAT, CORREO",J,M,59.5,3,2026-09-02
+AG043,Paola Ríos,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","WhatsApp, Chat, Correo",J,M,74.0,6,2026-06-04
+AG044,Lucía Quispe,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",CORREO,S,M,73.2,24,2024-12-11
+AG045,Ana Medina,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",Voz,J,T,63.0,2,2026-10-02
+AG046,Sofía Paredes,"Av. Elmer Faucett 3443, Callao, CAL-07001",WHATSAPP,s,T,91.8,32,2024-04-15
+AG047,Daniela Huamán,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",WhatsApp,S,T,78.5,21,2025-03-11
+AG048,Hugo Rojas,"Av. Elmer Faucett 3443, Callao, CAL-07001","WHATSAPP, CORREO, CHAT",J,T,67.7,4,2026-08-03
+AG049,Andrea Castillo,"Jr. Carabaya 520, Cercado de Lima, LIM-15001",Correo,S,T,76.4,31,2024-05-15
+AG050,Ximena Salazar,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",Chat,S,T,80.9,16,2025-08-08
+AG051,Luis Torres,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, Correo, WhatsApp",S,M,73.0,24,2024-12-11
+AG052,Andrea Ramírez,"Jr. Carabaya 520 ,  Cercado de Lima, LIM-15001",WhatsApp,J,N,68.4,4,2026-08-03
+AG053,Alonso Torres,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Chat",J,T,75.6,10,2026-02-04
+AG054,Lucía Gutiérrez,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",WhatsApp,S ,M,75.8,12,2025-12-06
+AG055,Manuel Cárdenas,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, WhatsApp",S,M,61.3,17,2025-07-09
+AG056,Piero Vargas,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","CORREO, CHAT",S,T,73.4,21,2025-03-11
+AG057,Fiorella Ríos,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","WhatsApp, Chat",S,N,83.4,26,2024-10-12
+AG058,Paola Silva,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, Correo",J,M,,10,2026-02-04
+AG059,Diego Torres,"Av. Elmer Faucett 3443, Callao, CAL-07001",Voz,J,T,70.5,9,2026-03-06
+AG060,Alonso Vega,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","Voz, Correo",S,M,88.0,16,2025-08-08
+AG061,Hugo Cárdenas,"Jr. Carabaya 520, Cercado de Lima, LIM-15001",VOZ,S,N,70.7,33,2024-03-16
+AG062,Mariana Vega,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","Chat, Correo, WhatsApp",J,M,77.0,2,2026-10-02
+AG063,Jorge Silva,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","WhatsApp, Correo, Chat",S,T,79.5,14,2025-10-07
+AG064,Camila Mendoza,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","Chat, Correo, WhatsApp",J,T,72.7,4,2026-08-03
+AG065,Alonso Ramírez,"Jr. Carabaya 520 ,  Cercado de Lima, LIM-15001","WhatsApp, Chat",SR,N,66.0,58,2022-02-25
+AG066,Fiorella Torres,"Av. Elmer Faucett 3443, Callao, CAL-07001","VOZ, CORREO, WHATSAPP",SR,N,92.2,78,2020-07-05
+AG067,Iván Quispe,"Av. Elmer Faucett 3443, Callao, CAL-07001","CHAT, CORREO, WHATSAPP",J,T,69.6,6,2026-06-04
+AG068,Bruno Rojas,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, WhatsApp",J,T,81.4,5,2026-07-04
+AG069,Ximena Cárdenas,"Av. Elmer Faucett 3443, Callao, CAL-07001",Voz,S,T,79.3,32,2024-04-15
+AG070,Gabriela Huamán,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Chat",J,N,61.2,1,2026-11-01
+AG071,Karen Ramírez,"Av. Elmer Faucett 3443, Callao, CAL-07001","CORREO, CHAT",S,M,72.4,26,2024-10-12
+AG072,Miguel Vega,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Chat, Correo",J,N,70.8,1,2026-11-01
+AG073,Ximena Medina,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","WHATSAPP, CHAT",s,T,80.2,22,2025-02-09
+AG074,Valeria Medina,"Av. Javier Prado Este 1450 ,  Torre B, San Isidro, LIM-15036","Voz, WhatsApp, Correo",SR,M,81.6,81,2020-04-06
+AG075,Iván Rojas,"Av. Javier Prado Este 1450 ,  Torre B, San Isidro, LIM-15036","Voz, WhatsApp, Correo",SR,M,78.5,82,2020-03-07
+AG076,Karen Salazar,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, Correo, WhatsApp",S,T,0.0,20,2025-04-10
+AG077,Diego Cárdenas,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Chat",J,M,66.3,10,2026-02-04
+AG078,Milagros Torres,"Jr. Carabaya 520, Cercado de Lima, LIM-15001",CORREO,SR,T,85.5,66,2021-06-30
+AG079,Karen Chávez,"Jr. Carabaya 520 ,  Cercado de Lima, LIM-15001","Correo, Chat",J,N,64.3,7,2026-05-05
+AG080,Bruno Ramírez,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",Chat,J,T,77.8,11,2026-01-05
+AG081,Carlos Salazar,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WHATSAPP, CHAT",J,T,,10,2026-02-04
+AG082,Milagros Paredes,"Av. Elmer Faucett 3443, Callao, CAL-07001",Voz,S,N,70.8,28,2024-08-13
+AG083,Alonso Paredes,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Correo, Chat",S,T,77.5,31,2024-05-15
+AG084,Ana Medina,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",Voz,J,M,61.5,4,2026-08-03
+AG085,Camila Rojas,"Av. Elmer Faucett 3443, Callao, CAL-07001","WHATSAPP, CORREO",J,T,81.0,3,2026-09-02
+AG086,Miguel Cárdenas,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, WhatsApp",S,T,81.1,19,2025-05-10
+AG087,Hugo Castillo,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Correo, Chat",S,M,76.0,22,2025-02-09
+AG088,Hugo Huamán,"Av. Elmer Faucett 3443, Callao, CAL-07001","VOZ, WHATSAPP, CORREO",S,M,75.6,26,2024-10-12
+AG089,Ana Ríos,"Jr. Carabaya 520, Cercado de Lima, LIM-15001",Voz,S,T,81.8,29,2024-07-14
+AG090,Mariana Quispe,"Av. Elmer Faucett 3443, Callao, CAL-07001","VOZ, CORREO, WHATSAPP",SR,M,84.3,39,2023-09-18
+AG091,Ana Paredes,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Chat, WhatsApp, Correo",sr,M,96.8,40,2023-08-19
+AG092,Hugo Medina,"Av. Elmer Faucett 3443, Callao, CAL-07001","Chat, Correo, WhatsApp",j,T,61.5,7,2026-05-05
+AG093,Milagros Salazar,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, Correo, WhatsApp",SR,T,77.4,72,2021-01-01
+AG094,Valeria Rojas,"Av. Elmer Faucett 3443, Callao, CAL-07001",WhatsApp,S,M,87.9,28,2024-08-13
+AG095,Valeria Gutiérrez,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, WhatsApp",S ,M,75.0,30,2024-06-14
+AG096,Bruno Vega,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",Chat,S,T,87.9,13,2025-11-06
+AG097,Lucía Medina,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","WHATSAPP, CHAT, CORREO",S,M,84.2,35,2024-01-16
+AG098,Hugo Huamán,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",WhatsApp,SR,T,76.5,53,2022-07-25
+AG099,Renzo Medina,"Av. Elmer Faucett 3443, Callao, CAL-07001",WhatsApp,J,T,63.7,5,2026-07-04
+AG100,Mariana Medina,"Av. Elmer Faucett 3443, Callao, CAL-07001","Chat, Correo, WhatsApp",S,N,78.3,27,2024-09-12
+AG101,Milagros Medina,"Av. Elmer Faucett 3443, Callao, CAL-07001",Correo,sr,M,84.5,86,2019-11-08
+AG102,Jorge Soto,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","WhatsApp, Correo",J,T,70.1,1,2026-11-01
+AG103,José Huamán,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","VOZ, CORREO, WHATSAPP",S,T,73.7,26,2024-10-12
+AG104,Lucía Cárdenas,"Jr. Carabaya 520, Cercado de Lima, LIM-15001",WhatsApp,J,N,67.4,10,2026-02-04
+AG105,Andrea Quispe,"Av. Elmer Faucett 3443, Callao, CAL-07001","Correo, Chat",S,N,85.0,33,2024-03-16
+AG106,Camila Mendoza,"Av. Elmer Faucett 3443, Callao, CAL-07001","Chat, Correo",J,N,77.3,1,2026-11-01
+AG107,Manuel Salazar,"Av. Elmer Faucett 3443, Callao, CAL-07001",WhatsApp,S ,M,72.5,26,2024-10-12
+AG108,Daniela Paredes,"Av. Elmer Faucett 3443, Callao, CAL-07001","Voz, WhatsApp, Correo",SR,T,0.0,91,2019-06-11
+AG109,Ximena Huamán,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, Correo, WhatsApp",S,T,77.1,35,2024-01-16
+AG110,Diego Huamán,"Av. Elmer Faucett 3443, Callao, CAL-07001","Chat, WhatsApp, Correo",J,M,58.6,1,2026-11-01
+AG111,Diego Cárdenas,"Av. Elmer Faucett 3443, Callao, CAL-07001",WhatsApp,S ,M,84.6,34,2024-02-15
+AG112,Paola Cárdenas,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","WhatsApp, Chat",J,M,72.0,5,2026-07-04
+AG113,Milagros Paredes,"Jr. Carabaya 520, Cercado de Lima, LIM-15001",WhatsApp,S,M,81.6,29,2024-07-14
+AG114,Fiorella Gutiérrez,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Chat",J,M,67.2,9,2026-03-06
+AG115,Camila Flores,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","WhatsApp, Correo",J,M,74.1,7,2026-05-05
+AG116,Gabriela Torres,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, WhatsApp, Correo",J,N,74.7,6,2026-06-04
+AG117,Sofía Chávez,"Av. Elmer Faucett 3443, Callao, CAL-07001","Chat, Correo, WhatsApp",J,N,76.1,7,2026-05-05
+AG118,José Silva,"Av. Elmer Faucett 3443, Callao, CAL-07001",Voz,S,N,76.8,22,2025-02-09
+AG119,José Torres,"Av. Elmer Faucett 3443, Callao, CAL-07001",Voz,J,N,70.4,4,2026-08-03
+AG120,Fiorella Silva,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","VOZ, CORREO, WHATSAPP",S ,N,,12,2025-12-06
+AG121,Renzo Castillo,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036","Voz, WhatsApp",S,M,75.7,0,2026-12-01
+AG122,Carlos Vargas,"Av. Javier Prado Este 1450, Torre B, San Isidro, LIM-15036",Voz,sr,T,92.9,0,2026-12-01
+AG123,Mariana Gutiérrez,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001","VOZ, WHATSAPP",J,N,68.4,0,2026-12-01
+AG124,Valeria Ríos,"Jr. Carabaya 520, Cercado de Lima, LIM-15001",WhatsApp,j,N,66.9,0,2026-12-01
+AG125,Mariana Ríos,"Av. Elmer Faucett 3443, Callao, CAL-07001","WhatsApp, Correo, Chat",J,M,72.2,0,2026-12-01
+AG126,Diego Paredes,"Av. Elmer Faucett 3443 ,  Callao, CAL-07001",WHATSAPP,j,M,72.7,0,2026-12-01
+AG127,Ximena Quispe,"Av. Javier Prado Este 1450 ,  Torre B, San Isidro, LIM-15036","Voz, WhatsApp",s,T,72.7,0,2026-12-01
+AG128,Gabriela Rojas,"Jr. Carabaya 520, Cercado de Lima, LIM-15001","Voz, Correo, WhatsApp",SR,M,81.5,0,2026-12-01
+AG129,Milagros Ramírez,"Av. Elmer Faucett 3443, Callao, CAL-07001","CORREO, CHAT",S,M,83.0,0,2026-12-01
+AG130,Karen Vega,"Av. Javier Prado Este 1450 ,  Torre B, San Isidro, LIM-15036","Voz, Correo",S,T,81.7,0,2026-12-01
